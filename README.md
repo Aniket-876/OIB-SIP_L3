@@ -2,9 +2,8 @@
 
 A clean, responsive calculator web application built using **HTML5**, **CSS3**, and **JavaScript** as part of the **OIB-SIP (Oasis Infobyte)** Web Development course/internship.
 
-## Live Demo
-Check out the live site deployed on GitHub Pages:  
-*(Replace with your live link: `https://aniket-876.github.io/OIB-SIP_L3/`)*
+
+
 
 ## Features
 - **Arithmetic Operations:** Perform standard calculations (addition, subtraction, multiplication, division) quickly and accurately.
